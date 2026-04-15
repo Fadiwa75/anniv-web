@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Favorite Person 💜</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <audio id="bgMusic" loop>
+  <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Cerita kita Heheh 💜</div>
+      <div class="nav-links">
+        <a href="#timeline">Timeline</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#letter">Letter</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="mini-text">a little website made with love</p>
+      <h1>Happy Anniversary, <span class="highlight">Sayangku Annisa Cintaku</span> 💜</h1>
+      <p class="hero-desc">
+        Kalau Webnya biasa biasa aja maaf ya sayang karna aku masih jadi programmer pemula, tapi sudah aku usahakan semaksimal mungkin untuk cintaku sayangku Annisa Padangku
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#letter" class="btn primary">Surat kecil</a>
+        <a href="#timeline" class="btn secondary">Our Story</a>
+      </div>
+    </div>
+
+    <div class="floating-hearts">
+      <span>💜</span>
+      <span>✨</span>
+      <span>💜</span>
+      <span>☁️</span>
+      <span>💜</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card intro-card">
+      <h2>Untukmu sayanggg</h2>
+      <p>
+        Website ini mungkin gak wowww bgt tapi aku buatnya make cinta sepenuh hati by, kalau tulisanku gak se puitis km maaf ya hhe nanti km aja yg buatin aku
+      </p>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="section-title">
+        <p class="section-tag">our moments</p>
+        <h2>Timeline Kita</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Awal Kita Kenal</h3>
+            <p>
+              Jujur ini part yang paling aku suka sharing ke orang terdekatku, tentang gimana kita bisa deket. Yang awalnya dari admin joki ml ku, lalu cinlok dan jadian HAHAHAAHHA
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>First Date</h3>
+            <p>
+              First date pertama kita yang super kaku dan jaim itu jujur memorable banget WKKWKWK, lucu aja kaya anak SMA baru pacaran. 
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Moment Favvv</h3>
+            <p>
+              Banyak banget momen fav kita, sampe bingung mau masukin yang mana. Pertemuan pertama, Ngonser bareng, Ketemu mamahku, Ketemu keluargaku, dan masih banyaaakk banget momen lain yang bikin aku makin cinta cinta banget
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>TODAAYYYY</h3>
+            <p>
+              HAPPY ANNIV SAYANGGKUUUU I KNOW KITA BAKALLL BISA NGELALUIN INI OMG WOWW SAYANGKU I LOVE YOUUU SO MUCHHHHH CINTAAA
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-title">
+        <p class="section-tag">memories</p>
+        <h2>Little Gallery</h2>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="images/foto1.jpg" alt="Foto 1" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/foto2.jpg" alt="Foto 2" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/foto3.jpg" alt="Foto 3" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/foto4.jpg" alt="Foto 4" />
+        </div>
+      </div>
+
+      
+    </section>
+
+    <section id="letter" class="section">
+      <div class="section-title">
+        <p class="section-tag">Dariku</p>
+        <h2>Surat cinta untuk Nisa</h2>
+      </div>
+
+      <div class="letter-box">
+        <p id="typed-text"></p>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="section-title">
+        <p class="section-tag">quiz dadakan</p>
+        <h2>Seberapa km tau kita</h2>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-header">
+          <p id="quizProgress">Question 1 of 3</p>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="quizContainer"></div>
+
+        <div class="quiz-actions">
+          <button id="nextQuestionBtn" class="btn primary">Next</button>
+          <button id="restartQuizBtn" class="btn secondary hidden">Play Again</button>
+        </div>
+
+        <div id="quizResultCard" class="quiz-result-card hidden">
+          <h3 id="quizResultTitle"></h3>
+          <p id="quizResultText"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-section">
+      <div class="final-card">
+        <p class="final-top">one more thing</p>
+        <h2>Klik ini ya baby</h2>
+        <button id="surpriseBtn" class="btn primary">Open Surprise</button>
+
+        <div id="finalMessage" class="final-message hidden">
+          <h3>I love you, always 💜</h3>
+          <p>
+            Happy anniversary, sayang.<br />
+            Thank you for being you.<br />
+            Thank you for staying.<br />
+            Thank you for loving me.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="surpriseModal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeModal" class="close-btn">&times;</span>
+      <p class="modal-top">special unlocked 💜</p>
+      <h2>You did it, sayang.</h2>
+      <p>
+        HEHEHEHE SELAMAT BY
+      </p>
+      <p>
+        Hadiah utamanya adalah... adalah... kotak dalam karung cihuyyy
+      </p>
+      <h3>You are deeply loved. 💜</h3>
+      <img src="images/qr.png" alt="QR Code" class="qr-image">
+
+<p class="qr-text">
+  Scan ini ya cintaku cantiku padangku
+</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
